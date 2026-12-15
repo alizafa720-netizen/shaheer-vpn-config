@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "updatedAt": "2026-12-16",
   "app": {
     "name": "Shaheer VPN",
@@ -9,8 +9,8 @@
     {
       "code": "us",
       "name": "USA",
-      "host": "ozdau-38-18-228-47.run.pinggy-free.link",
-      "port": 39913,
+      "host": "oftua-38-18-228-47.run.pinggy-free.link",
+      "port": 44959,
       "scheme": "http",
       "live": true
     },
