@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "updatedAt": "2026-12-16",
   "app": {
     "name": "Shaheer VPN",
@@ -107,5 +107,11 @@
     "appVersion": "1.0.0",
     "extensionUrl": "https://github.com/alizafa720-netizen/shaheer-vpn-config",
     "appUrl": "https://github.com/alizafa720-netizen/shaheer-vpn-config"
+  },
+  "ui": {
+    "name": "Shaheer VPN",
+    "tagline": "Fast · Private · Free",
+    "accent": "#a855f7",
+    "accent2": "#22d3ee"
   }
 }
