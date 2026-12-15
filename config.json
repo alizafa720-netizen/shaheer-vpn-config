@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updatedAt": "2026-12-16",
   "app": {
     "name": "Shaheer VPN",
@@ -101,5 +101,11 @@
       "name": "Pakistan"
     }
   ],
-  "autoRenew": true
+  "autoRenew": true,
+  "updates": {
+    "extensionVersion": "1.4.1",
+    "appVersion": "1.0.0",
+    "extensionUrl": "https://github.com/alizafa720-netizen/shaheer-vpn-config",
+    "appUrl": "https://github.com/alizafa720-netizen/shaheer-vpn-config"
+  }
 }
